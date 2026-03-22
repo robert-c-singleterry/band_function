@@ -57,7 +57,7 @@ R = 1.5_rkind
 F = BF%Band_Function ( R )
 !
 Ra(1) = 1.5_rkind
-Ra(1) = 15.0_rkind
+Ra(2) = 15.0_rkind
 Fa = BF%Band_Function ( Ra )
 ```
 
